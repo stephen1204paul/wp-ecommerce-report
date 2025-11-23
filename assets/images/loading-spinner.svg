@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="40" height="40" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+  <!-- Animated Loading Spinner -->
+  <defs>
+    <linearGradient id="spinner-gradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#0073aa;stop-opacity:0" />
+      <stop offset="100%" style="stop-color:#0073aa;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <circle cx="20" cy="20" r="18"
+          stroke="url(#spinner-gradient)"
+          stroke-width="3"
+          fill="none"
+          stroke-linecap="round">
+    <animateTransform
+      attributeName="transform"
+      type="rotate"
+      from="0 20 20"
+      to="360 20 20"
+      dur="1s"
+      repeatCount="indefinite"/>
+  </circle>
+
+  <circle cx="20" cy="20" r="18"
+          stroke="#e0e0e0"
+          stroke-width="3"
+          fill="none"
+          opacity="0.2" />
+</svg>
